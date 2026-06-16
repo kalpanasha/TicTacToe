@@ -1,0 +1,81 @@
+# ===========================================================================
+# Node / Vite frontend
+# ===========================================================================
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.local
+
+# Vite / TS build info
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# ===========================================================================
+# .NET / ASP.NET Core backend
+# ===========================================================================
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+
+# .NET restore / build artifacts
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+*.binlog
+
+# Test results & coverage
+[Tt]est[Rr]esult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# Visual Studio / Rider / user-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.userprefs
+*_i.c
+*_p.c
+*.dbmdl
+*.pidb
+*.svclog
+
+# ===========================================================================
+# OS / editor noise
+# ===========================================================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*~
